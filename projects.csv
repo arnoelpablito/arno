@@ -1,12 +1,15 @@
-title,category,month,year,humanities,computation,hours,description
-Firefox Blocker,Code,8,2026,1,9,10,Browser extension for digital self-control
-Parliamentary Speech Analysis,Research,6,2026,7,9,110,NLP analysis of political discourse
-Does Anti-Capitalist Discourse Influence Lyrics Attention in French Rap?,Research,4,2026,9,6,150,Using AI annotation and mixed linear model
-Identify character movement in the novel,Research Internship,1,2026,9,9,300,Modeling character movement using NLP methods
-Qui écrit qui ? Mise en scène des personnages et genre de l’auteur.,Prediction,12,2025,7,9,90,Using supervised classifcation models (GB/RF/LM) to predict writer's genre based on character staging
-Predicting bike rental demand from weather and calendar features,Prediction,12,2025,2,8,15,Predict hourly bike rental demand using weather seasonality and calendar indicators from the UCI Bike Sharing Dataset.
-Can we predict the score of a video game based on its Steam page?,Prediction,11,2025,3,7,30,Cleaning steam game data and predicting game score using LASSO and Ridge linear regression 
-PSLove,Code,6,2025,1,7,70,Building a matchmaking app for PSL students using Flutter (finished but not published) 
-Are older paintings more colorful?,Research,5,2025,5,8,90,Scraping and analysing paintings
-What Explains Wealth Variations among Colonized Countries?,Research,1,2025,6,7,60,Multivariate regression on geography/wealth/colonial violence 
-Does higher air pollution increase respiratory disease fatalities?,Research,11,2024,4,5,20,Linear regression between NO2 levels and mortality
+title,category,month,year,humanities,computation,hours,description,pdf,ipynb
+Analyse des conséquences financiere dans le marché des autographes ,Research,1,2027,8,7,200,A history of art analysis on the scandals of the french autograph market (not finished),,
+Lien entre décisions juridique et médias dans la caractérisition des auteurs de delit d’initié aux USA ,Research,12,2026,8,6,175,,,
+Relations entre cinéma et rap francais,Research,12,2026,6,7,150,,,
+Base de données des notes de frais des élus francais,Database,1,2026,3,10,250,,,
+Parliamentary Speech Analysis,Research,6,2026,7,9,110,NLP analysis of political discourse,yes,
+Does Anti-Capitalist Discourse Influence Lyrics Attention in French Rap?,Research,4,2026,9,6,150,Using AI annotation and mixed linear model,yes,
+Identify character movement in the novel,Research Internship,1,2026,9,9,300,Modeling character movement using NLP methods,no,
+Qui écrit qui ? Mise en scène des personnages et genre de l’auteur.,Prediction,12,2025,7,9,90,Using supervised classifcation models (GB/RF/LM) to predict writer's genre based on character staging,yes,
+Predicting bike rental demand from weather and calendar features,Prediction,12,2025,2,8,15,Predict hourly bike rental demand using weather seasonality and calendar indicators from the UCI Bike Sharing Dataset.,,
+Can we predict the score of a video game based on its Steam page?,Prediction,11,2025,3,7,30,Cleaning steam game data and predicting game score using LASSO and Ridge linear regression ,,
+PSLove,Code,6,2025,1,7,70,Building a matchmaking app for PSL students using Flutter (finished but not published) ,no,
+Are older paintings more colorful?,Research,5,2025,5,8,90,Scraping and analysing paintings,yes,
+What Explains Wealth Variations among Colonized Countries?,Research,1,2025,6,7,60,Multivariate regression on geography/wealth/colonial violence ,yes,
+Does higher air pollution increase respiratory disease fatalities?,Research,11,2024,4,5,20,Linear regression between NO2 levels and mortality,,
